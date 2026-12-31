@@ -63,9 +63,9 @@ DOH = Doha, Qatar, MON = Monastir, Tunisia, VAL = Valencia, Spain, POR = Vale do
 
 ## Project materials
 
-- [Case study](case_study.pdf)
-- [Jupyter notebook](tennis_schedule.ipynb)
-- [Video walkthrough](video_walkthrough.mp4)
+- [Case study]
+- [Jupyter notebook]
+- [Video walkthrough]
 
 ## Author
 
